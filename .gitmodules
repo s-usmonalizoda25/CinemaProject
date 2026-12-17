@@ -1,0 +1,15 @@
+[submodule "apiGatewayCinemaProject"]
+	path = apiGatewayCinemaProject
+	url = https://github.com/s-usmonalizoda25/api-gateway.git
+[submodule "userServiceCinemaProject"]
+	path = userServiceCinemaProject
+	url = https://github.com/s-usmonalizoda25/userServiceCinemaProject.git
+[submodule "movieServiceCinemaProject"]
+	path = movieServiceCinemaProject
+	url = https://github.com/s-usmonalizoda25/movieServiceCinemaProject.git
+[submodule "bookingServiceCinemaProject"]
+	path = bookingServiceCinemaProject
+	url = https://github.com/s-usmonalizoda25/bookingServiceCinemaProject.git
+[submodule "protoCinemaProject"]
+	path = protoCinemaProject
+	url = https://github.com/s-usmonalizoda25/protoCinemaService.git
